@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Anniversary 💖</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      color: #333;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    header {
+      padding: 40px 20px;
+      color: white;
+      background: rgba(0, 0, 0, 0.3);
+      backdrop-filter: blur(6px);
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      margin: 0;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+      animation: fadeIn 3s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+/* Love Letter Styling */
+    .love-letter {
+      max-width: 800px;
+      margin: 30px auto;
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: 20px;
+      padding: 30px 25px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      font-size: 1.2em;
+      line-height: 1.6em;
+      color: #d63384;
+      text-align: left;
+      position: relative;
+    }
+
+    .love-letter::before {
+      content: "💌";
+      font-size: 3em;
+      position: absolute;
+      top: -25px;
+      left: 20px;
+    }
+
+    .love-letter h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 2em;
+      color: #ff2e63;
+    }
+
+    /* Gallery Styling */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 15px;
+      margin: 40px auto;
+      width: 90%;
+      max-width: 1000px;
+    }
+
+    .gallery img, 
+    .gallery video {
+      width: 100%;
+      height: 280px;          /* 🔥 same size for both */
+      object-fit: cover;      /* crop nicely */
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+      background: #000;
+    }
+
+    .gallery img:hover,
+    .gallery video:hover {
+      transform: scale(1.05);
+    }
+
+    /* Music Section */
+    .music {
+      margin: 40px 0;
+    }
+
+    audio {
+      margin-top: 20px;
+    }
+
+    /* QR Code Section */
+    .qr-section {
+      margin: 50px auto;
+      padding: 20px;
+      background: white;
+      width: fit-content;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .qr-section h2 {
+      margin-bottom: 15px;
+      color: #d63384;
+    }
+
+    footer {
+      margin: 40px 0 20px;
+      font-size: 0.9em;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Happy Anniversary My Love ❤️</h1>
+    <p>Every picture and memory tells our beautiful story…</p>
+  </header>
+
+  <!-- Love Letter Section -->
+  <section class="love-letter">
+    <h2>My Love Letter to You 💖</h2>
+    <p>
+      My Dearest Love,<br><br>
+      Happy Anniversary! From the moment we met, my life has been brighter, happier, and filled with so much love because of you. Every day with you is a treasure I will forever hold close to my heart.<br><br>
+      You are my best friend, my joy, my comfort, and my greatest support. Thank you for loving me in every moment, for laughing with me, and for standing by my side through everything.<br><br>
+      I love you more with every passing day. Here's to our past, our present, and all the beautiful memories we will continue to make together. ❤️<br><br>
+      Always yours,<br>
+      <strong>Your's Pauksa kway</strong>
+    </p>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery">
+    <img src="asset/mama.jpg" alt="Memory 1">
+    <video src="asset/memo4.mp4" controls></video>
+    <img src="asset/love.jpg" alt="Memory 2">
+  </section>
+
+  <!-- Music -->
+  <section class="music">
+    <h2>Our Song 🎶</h2>
+    <audio controls autoplay loop>
+      <source src="asset/perfect.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </section>
+
+  <!-- QR Code Section -->
+<section class="qr-section">
+  <h2>Scan This QR To Open Our Love Page 💕</h2>
+  <canvas id="qrcode"></canvas>
+</section>
+
+<!-- QRious Library -->
+<script src="https://cdn.jsdelivr.net/npm/qrious/dist/qrious.min.js"></script>
+<script>
+  // Replace this link with your actual live website URL
+  var websiteLink = "https://github.com/thantyamin681-collab/anni-gift.git";
+  var qr = new QRious({
+    element: document.getElementById("qrcode"),
+    value: websiteLink,
+    size: 300,           // bigger size for better scanning
+    background: "white",
+    foreground: "#d63384",
+    level: "H"           // high error correction
+  });
+</script>
+
+</body>
+</html>
